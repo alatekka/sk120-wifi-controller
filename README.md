@@ -75,6 +75,8 @@ Firmware for an **ESP-01 (ESP8266)** that turns the **XY-SK120** buck-boost powe
 
 **An original, parametric 3D-printable case** for one SK120 (Gridfinity 2×2) or two side by side (4×2, CH1/CH2 on one ESP-01). It has 4 mm banana outputs, a DC jack or USB-C PD input, an ESP-01 cradle, ventilation and Gridfinity magnets. STL files are ready to print; the source is OpenSCAD.
 
+Licence: **CC BY-NC 4.0**, © Alatekka. الرخصة: الاستخدام الشخصي مسموح مع ذكر «على تكّة»، والبيع بإذن.
+
 → **[enclosure/](enclosure/)**: STL files, print settings, parts list, assembly and dual-unit wiring. *v0.1, not yet test-printed.*
 
 ---
@@ -106,4 +108,4 @@ Releases are built by GitHub Actions: push a tag `vX.Y.Z` and the `.bin` / `.bin
 
 ---
 
-MIT License · © 2026 [Alatekka — على تكّة](https://alatekka.com)
+© 2026 [Alatekka — على تكّة](https://alatekka.com) · Firmware: MIT License · 3D case: [CC BY-NC 4.0](enclosure/LICENSE.md)

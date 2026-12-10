@@ -1,6 +1,9 @@
 // =====================================================================
 //  Alatekka SK120 WiFi case — علبة على تكّة لمزود الطاقة SK120
-//  Original design, MIT licence. https://github.com/alatekka/sk120-wifi-controller
+//  © 2026 Alatekka (على تكّة) — https://alatekka.com
+//  Original design. Licence: CC BY-NC 4.0 (credit Alatekka, no commercial use
+//  without written permission). https://creativecommons.org/licenses/by-nc/4.0/
+//  Source: https://github.com/alatekka/sk120-wifi-controller
 //
 //  One file, two cases:
 //    UNITS = 1  -> one SK120,  Gridfinity 2x2 footprint (83.5 x 83.5 mm)
@@ -200,12 +203,17 @@ module lid() {
       text("على تكّة", size = UNITS == 2 ? 9 : 7.5, font = FONT_AR, halign = "center", valign = "center", direction = "rtl", language = "ar", script = "arabic");
     translate([W / 2, 13.5, LID_T - 0.6]) linear_extrude(1)
       text(UNITS == 2 ? "SK120 x2  WiFi" : "SK120  WiFi", size = 3.6, font = FONT_EN, halign = "center", valign = "center");
+    // copyright, engraved on the underside (inside the lip)
+    translate([W / 2, D / 2 - 8, -eps]) mirror([0, 1, 0]) linear_extrude(0.5) {
+      translate([0, 3, 0]) text("© 2026 ALATEKKA", size = 4, font = FONT_EN, halign = "center", valign = "center");
+      translate([0, -4, 0]) text("alatekka.com · CC BY-NC 4.0", size = 2.8, font = FONT_EN, halign = "center", valign = "center");
+    }
   }
 }
 
 /* ---------------- output ---------------- */
 if (PART == "body") body();
-else if (PART == "lid") translate([0, 0, LID_T]) mirror([0, 0, 1]) lid();   // print top-down
+else if (PART == "lid") translate([0, D, LID_T]) rotate([180, 0, 0]) lid();   // flipped (not mirrored): print top face down
 else {
   color("#1b2230") body();
   color("#00b8d4") translate([0, 0, H + 0.2]) lid();

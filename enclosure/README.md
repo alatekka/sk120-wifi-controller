@@ -5,7 +5,7 @@
   <img src="img/front_x2.png" width="45%" alt="SK120 case, dual">
 </p>
 
-**تصميم أصلي مفتوح المصدر (MIT)** لعلبة تُطبع بالطابعة ثلاثية الأبعاد، بنسختين من نفس الملف:
+**تصميم أصلي © 2026 «على تكّة»، برخصة [CC BY-NC 4.0](LICENSE.md)** لعلبة تُطبع بالطابعة ثلاثية الأبعاد، بنسختين من نفس الملف:
 
 | النسخة | المقاس | Gridfinity |
 |---|---|---|
@@ -81,7 +81,7 @@ SK120 #1 5V ──► منظّم 3.3V ──► ESP-01 3V3 + EN     (5V الجه
 
 ## English
 
-An **original, open-source (MIT)** 3D-printable case for the XY-SK120, generated from one parametric OpenSCAD file:
+An **original 3D-printable case, © 2026 Alatekka, licensed [CC BY-NC 4.0](LICENSE.md)**, for the XY-SK120, generated from one parametric OpenSCAD file:
 
 - **`UNITS = 1`:** 83.5 × 83.5 × 76 mm, Gridfinity 2×2.
 - **`UNITS = 2`:** 167.5 × 83.5 × 76 mm, Gridfinity 4×2. Two SK120s side by side (CH1, CH2), one shared DC input and one ESP-01.
